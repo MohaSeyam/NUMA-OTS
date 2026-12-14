@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "NUMA-Aware Task Scheduling for Shared-Memory Parallel Applications Using OpenMP: A Simulation-Based Study"
+message: "If you use this simulation suite, runtime hook, or dataset, please cite it as below."
+type: software
+authors:
+  - given-names: Khalil Ibrahim
+    family-names: Abu Zanouna
+    affiliation: Computer Engineering Department, Islamic University of Gaza
+    email: kzanouneh@iugaza.edu.ps
+  - given-names: Mohammed Abdulsalam
+    family-names: Seyam
+    affiliation: Computer Engineering Department, Islamic University of Gaza
+    email: mseyam7@students.iugaza.edu.ps
+license: MIT
+version: 1.0.0
+date-released: 2026-12-14
+doi: 10.5281/zenodo.25211625
+repository-code: "https://github.com/MohaSeyam/NUMA-OTS"
+url: "https://github.com/MohaSeyam/NUMA-OTS"
+keywords:
+  - NUMA
+  - OpenMP
+  - task scheduling
+  - work stealing
+  - page migration
+  - discrete-event simulation
